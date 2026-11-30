@@ -360,13 +360,13 @@
     "stability": 100
   },
   {
-    "name": "牛二线路",
-    "url": "https://9280.kstore.space/wex.json",
+    "name": "盒子迷2026",
+    "url": "https://盒子迷.top/禁止贩卖",
     "enable": true,
     "last_check": "",
     "status": "unknown",
-    "score": 80,
-    "grade": "A",
+    "score": 60,
+    "grade": "B",
     "stability": 100
   },
   {
@@ -540,6 +540,16 @@
     "stability": 100
   },
   {
+    "name": "苍蓝",
+    "url": "https://13537.kstore.vip/tvbox/test.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 50,
+    "grade": "C",
+    "stability": 100
+  },
+  {
     "name": "新接口",
     "url": "https://www.iyouhun.com/tv/wex",
     "enable": true,
@@ -660,26 +670,6 @@
     "stability": 100
   },
   {
-    "name": "盒子迷2026",
-    "url": "https://盒子迷.top/禁止贩卖",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 85
-  },
-  {
-    "name": "苍蓝",
-    "url": "https://13537.kstore.vip/tvbox/test.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 50,
-    "grade": "C",
-    "stability": 85
-  },
-  {
     "name": "南风线路",
     "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/Xc.json",
     "enable": true,
@@ -698,15 +688,5 @@
     "score": 60,
     "grade": "B",
     "stability": 57
-  },
-  {
-    "name": "饭太硬线路",
-    "url": "http://www.饭太硬.art/tv",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 14
   }
 ]
