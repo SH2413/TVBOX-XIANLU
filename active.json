@@ -460,6 +460,16 @@
     "stability": 100
   },
   {
+    "name": "肥猫线路.com",
+    "url": "http://肥猫.com/",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
+    "stability": 100
+  },
+  {
     "name": "王二小接口",
     "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
     "enable": true,
@@ -650,14 +660,14 @@
     "stability": 100
   },
   {
-    "name": "肥猫线路.com",
-    "url": "http://肥猫.com/",
+    "name": "我的借口",
+    "url": "https://tvbox.catvod.com/catvod.json",
     "enable": true,
     "last_check": "",
     "status": "unknown",
     "score": 60,
     "grade": "B",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "南风线路",
@@ -672,16 +682,6 @@
   {
     "name": "高天流云",
     "url": "https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 57
-  },
-  {
-    "name": "我的借口",
-    "url": "https://tvbox.catvod.com/catvod.json",
     "enable": true,
     "last_check": "",
     "status": "unknown",
