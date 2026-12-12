@@ -640,6 +640,16 @@
     "stability": 100
   },
   {
+    "name": "我的借口",
+    "url": "https://tvbox.catvod.com/catvod.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
+    "stability": 100
+  },
+  {
     "name": "双龙",
     "url": "https://xn--jory77o.v.nxog.top/apia.php?id=1",
     "enable": true,
@@ -658,16 +668,6 @@
     "score": 60,
     "grade": "B",
     "stability": 100
-  },
-  {
-    "name": "我的借口",
-    "url": "https://tvbox.catvod.com/catvod.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 85
   },
   {
     "name": "南风线路",
@@ -690,14 +690,14 @@
     "stability": 57
   },
   {
-    "name": "饭太硬线路",
-    "url": "http://www.饭太硬.art/tv",
+    "name": "福利",
+    "url": "https://github.com/bizhangjie/CatVodSpider/blob/main/json/index18.json",
     "enable": true,
     "last_check": "",
     "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 14
+    "score": 40,
+    "grade": "C",
+    "stability": 42
   },
   {
     "name": "影视仓单线",
@@ -707,7 +707,7 @@
     "status": "unknown",
     "score": 60,
     "grade": "B",
-    "stability": 14
+    "stability": 28
   },
   {
     "name": "影视仓",
@@ -717,11 +717,21 @@
     "status": "unknown",
     "score": 60,
     "grade": "B",
-    "stability": 14
+    "stability": 28
   },
   {
     "name": "uuccc",
     "url": "http://xn--5mqx81b535a.com/",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
+    "stability": 28
+  },
+  {
+    "name": "饭太硬线路",
+    "url": "http://www.饭太硬.art/tv",
     "enable": true,
     "last_check": "",
     "status": "unknown",
