@@ -10,16 +10,6 @@
     "stability": 100
   },
   {
-    "name": "欧歌",
-    "url": "http://tv.nxog.top/api.php?mz=xb&id=1&b=欧歌",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
     "name": "多仓",
     "url": "https://cyuan.netlify.app/tvbox/duo.json",
     "enable": true,
@@ -420,16 +410,6 @@
     "stability": 100
   },
   {
-    "name": "欧歌接口",
-    "url": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
     "name": "王二小",
     "url": "https://9280.kstore.vip/newwex.json",
     "enable": true,
@@ -650,16 +630,6 @@
     "stability": 100
   },
   {
-    "name": "双龙",
-    "url": "https://xn--jory77o.v.nxog.top/apia.php?id=1",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
     "name": "18+",
     "url": "https://raw.githubusercontent.com/xzqcsa/ysc/837da76da2309050fa377e0e366896ea6a64e32f/xzqzy/18.json",
     "enable": true,
@@ -690,16 +660,6 @@
     "stability": 57
   },
   {
-    "name": "福利",
-    "url": "https://github.com/bizhangjie/CatVodSpider/blob/main/json/index18.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 42
-  },
-  {
     "name": "影视仓单线",
     "url": "http://影视仓.com/",
     "enable": true,
@@ -707,7 +667,7 @@
     "status": "unknown",
     "score": 60,
     "grade": "B",
-    "stability": 28
+    "stability": 42
   },
   {
     "name": "影视仓",
@@ -717,7 +677,7 @@
     "status": "unknown",
     "score": 60,
     "grade": "B",
-    "stability": 28
+    "stability": 42
   },
   {
     "name": "uuccc",
@@ -727,7 +687,7 @@
     "status": "unknown",
     "score": 60,
     "grade": "B",
-    "stability": 28
+    "stability": 42
   },
   {
     "name": "饭太硬线路",
