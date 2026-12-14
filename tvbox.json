@@ -19,15 +19,6 @@
       "filterable": 0
     },
     {
-      "key": "运输车多仓",
-      "name": "运输车多仓",
-      "type": 3,
-      "api": "https://weixine.net/api.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "挺好分享多仓",
       "name": "挺好分享多仓",
       "type": 3,
@@ -86,6 +77,15 @@
       "name": "应用多多家庭版",
       "type": 3,
       "api": "http://yydsys.top/duo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "俊佬线路",
+      "name": "俊佬线路",
+      "type": 3,
+      "api": "http://home.jundie.top:81/top98.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
