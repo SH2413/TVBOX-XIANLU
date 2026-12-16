@@ -100,138 +100,8 @@
     "stability": 100
   },
   {
-    "name": "蜂蜜线路",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 100
-  },
-  {
-    "name": "霜辉月明",
-    "url": "https://ghproxy.com/https://raw.githubuserntent.com/lm317379829/PyramidStore/main/py.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 100
-  },
-  {
-    "name": "运输车(有跑马灯)",
-    "url": "https://weixine.net/ysc.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 50,
-    "grade": "C",
-    "stability": 100
-  },
-  {
-    "name": "x分享者线路",
-    "url": "https://agit.ai/66666/mao/raw/branch/master/00/000.m3u8",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
-    "name": "影视线路",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/tv-player/tvbox-ine/main/tv/fj.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 100
-  },
-  {
-    "name": "agit/abc线路",
-    "url": "https://agit.ai/n/b/raw/branch/a/b/c.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
-    "name": "佰欣园线路",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/chengxueli818913/maoTV/main/44.t",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 100
-  },
-  {
-    "name": "zzz1线路",
-    "url": "https://agit.ai/mmmgit/tvbox/raw/branch/main/zzz1.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
-    "name": "胖鸭线路",
-    "url": "https://agit.ai/cyl518/ylraw/branch/master/ml.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
-    "name": "甜蜜线路",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/kebedd69/TVbox-interface/main/%E7%94%9c%E8%9C%9C.ison",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 100
-  },
-  {
     "name": "小马线路",
     "url": "https://szyyds.cn/tv/x.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 100
-  },
-  {
-    "name": "木线路",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/xianyuyimu/TVBOx-/main/TVBox/%E4%B8%80%E6%9C%A8%E8%87%AA%E7%94%A8.i500",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 100
-  },
-  {
-    "name": "kvymin线路",
-    "url": "https://agit.ai/kvymin/TV/raw/branch/master/Box.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 100
-  },
-  {
-    "name": "荷城茶秀",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYichaHang/tvbox/main/ysj.json",
     "enable": true,
     "last_check": "",
     "status": "unknown",
@@ -245,8 +115,8 @@
     "enable": true,
     "last_check": "",
     "status": "unknown",
-    "score": 60,
-    "grade": "B",
+    "score": 80,
+    "grade": "A",
     "stability": 100
   },
   {
@@ -555,8 +425,8 @@
     "enable": true,
     "last_check": "",
     "status": "unknown",
-    "score": 60,
-    "grade": "B",
+    "score": 80,
+    "grade": "A",
     "stability": 100
   },
   {
@@ -620,24 +490,14 @@
     "stability": 85
   },
   {
-    "name": "南风线路",
-    "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/Xc.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 57
-  },
-  {
-    "name": "高天流云",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+    "name": "宝盒接口",
+    "url": "http://宝盒接口.top",
     "enable": true,
     "last_check": "",
     "status": "unknown",
     "score": 60,
     "grade": "B",
-    "stability": 57
+    "stability": 85
   },
   {
     "name": "饭太硬线路",
