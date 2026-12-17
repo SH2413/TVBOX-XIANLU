@@ -460,6 +460,66 @@
     "stability": 85
   },
   {
+    "name": "运输车(有跑马灯)",
+    "url": "https://weixine.net/ysc.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 50,
+    "grade": "C",
+    "stability": 85
+  },
+  {
+    "name": "x分享者线路",
+    "url": "https://agit.ai/66666/mao/raw/branch/master/00/000.m3u8",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 85
+  },
+  {
+    "name": "agit/abc线路",
+    "url": "https://agit.ai/n/b/raw/branch/a/b/c.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 85
+  },
+  {
+    "name": "zzz1线路",
+    "url": "https://agit.ai/mmmgit/tvbox/raw/branch/main/zzz1.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 85
+  },
+  {
+    "name": "胖鸭线路",
+    "url": "https://agit.ai/cyl518/ylraw/branch/master/ml.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 85
+  },
+  {
+    "name": "kvymin线路",
+    "url": "https://agit.ai/kvymin/TV/raw/branch/master/Box.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 85
+  },
+  {
     "name": "王二小（网盘4K）",
     "url": "http://tvbox.王二小放牛娃.top",
     "enable": true,
@@ -498,6 +558,26 @@
     "score": 60,
     "grade": "B",
     "stability": 85
+  },
+  {
+    "name": "南风线路",
+    "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/Xc.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 42
+  },
+  {
+    "name": "福利",
+    "url": "https://github.com/bizhangjie/CatVodSpider/blob/main/json/index18.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 42
   },
   {
     "name": "饭太硬线路",

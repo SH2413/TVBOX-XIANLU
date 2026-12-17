@@ -7,7 +7,7 @@
     "status": "unknown",
     "score": 20,
     "grade": "FAIL",
-    "stability": 42
+    "stability": 28
   },
   {
     "name": "云星日记",
@@ -16,7 +16,7 @@
     "last_check": "",
     "status": "unknown",
     "score": 0,
-    "grade": "HTTPConnectionPool(host='jk.itvbox.cc', port=66): Max retries exceeded with url: /%E5%8F%AF%E8%A7%86TV/%E4%BA%91%E6%98%9F%E6%97%A5%E8%AE%B0/%E4%BB%93%E5%BA%93/api.json (Caused by ConnectTimeoutError(<HTTPConnection(host='jk.itvbox.cc', port=66) at 0x7bbcff8a4c50>, 'Connection to jk.itvbox.cc timed out. (connect timeout=8)'))",
+    "grade": "HTTPConnectionPool(host='jk.itvbox.cc', port=66): Max retries exceeded with url: /%E5%8F%AF%E8%A7%86TV/%E4%BA%91%E6%98%9F%E6%97%A5%E8%AE%B0/%E4%BB%93%E5%BA%93/api.json (Caused by ConnectTimeoutError(<HTTPConnection(host='jk.itvbox.cc', port=66) at 0x7fd2ca18d390>, 'Connection to jk.itvbox.cc timed out. (connect timeout=8)'))",
     "stability": 0
   },
   {
@@ -26,7 +26,7 @@
     "last_check": "",
     "status": "unknown",
     "score": 0,
-    "grade": "HTTPConnectionPool(host='52bsj.vip', port=98): Max retries exceeded with url: /wuaihouse (Caused by ConnectTimeoutError(<HTTPConnection(host='52bsj.vip', port=98) at 0x7bbcff8bddd0>, 'Connection to 52bsj.vip timed out. (connect timeout=8)'))",
+    "grade": "HTTPConnectionPool(host='52bsj.vip', port=98): Max retries exceeded with url: /wuaihouse (Caused by NewConnectionError(\"HTTPConnection(host='52bsj.vip', port=98): Failed to establish a new connection: [Errno 113] No route to host\"))",
     "stability": 0
   },
   {
@@ -117,7 +117,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "霜辉月明",
@@ -127,7 +127,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "阿里精品专线",
@@ -290,16 +290,6 @@
     "stability": 0
   },
   {
-    "name": "运输车(有跑马灯)",
-    "url": "https://weixine.net/ysc.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 0,
-    "grade": "HTTPSConnectionPool(host='weixine.net', port=443): Read timed out. (read timeout=8)",
-    "stability": 85
-  },
-  {
     "name": "欧歌线路",
     "url": "http://tv.nxog.top/m/111.php?DU=%E6%AC%A7%E6%AD%8C&mz=index2&xl=&jar=index2",
     "enable": true,
@@ -336,28 +326,8 @@
     "last_check": "",
     "status": "unknown",
     "score": 0,
-    "grade": "HTTPConnectionPool(host='52bsj.vip', port=98): Max retries exceeded with url: /wuai (Caused by ConnectTimeoutError(<HTTPConnection(host='52bsj.vip', port=98) at 0x7bbcff6f3390>, 'Connection to 52bsj.vip timed out. (connect timeout=8)'))",
+    "grade": "HTTPConnectionPool(host='52bsj.vip', port=98): Max retries exceeded with url: /wuai (Caused by NewConnectionError(\"HTTPConnection(host='52bsj.vip', port=98): Failed to establish a new connection: [Errno 113] No route to host\"))",
     "stability": 0
-  },
-  {
-    "name": "x分享者线路",
-    "url": "https://agit.ai/66666/mao/raw/branch/master/00/000.m3u8",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 0,
-    "grade": "HTTPSConnectionPool(host='agit.ai', port=443): Max retries exceeded with url: /66666/mao/raw/branch/master/00/000.m3u8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "stability": 85
-  },
-  {
-    "name": "南风线路",
-    "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/Xc.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 0,
-    "grade": "HTTPSConnectionPool(host='agit.ai', port=443): Max retries exceeded with url: /Yoursmile7/TVBox/raw/branch/master/Xc.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "stability": 42
   },
   {
     "name": "城云星日记",
@@ -366,7 +336,7 @@
     "last_check": "",
     "status": "unknown",
     "score": 0,
-    "grade": "HTTPConnectionPool(host='itvbox.cc', port=80): Max retries exceeded with url: /tvbox/%E4%BA%91%E6%98%9F%E6%97%A5%E8%AE%B0/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='itvbox.cc', port=80) at 0x7bbcff6fd890>, 'Connection to itvbox.cc timed out. (connect timeout=8)'))",
+    "grade": "HTTPConnectionPool(host='itvbox.cc', port=80): Max retries exceeded with url: /tvbox/%E4%BA%91%E6%98%9F%E6%97%A5%E8%AE%B0/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='itvbox.cc', port=80) at 0x7fd2ca009990>, 'Connection to itvbox.cc timed out. (connect timeout=8)'))",
     "stability": 0
   },
   {
@@ -447,17 +417,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 85
-  },
-  {
-    "name": "agit/abc线路",
-    "url": "https://agit.ai/n/b/raw/branch/a/b/c.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 0,
-    "grade": "HTTPSConnectionPool(host='agit.ai', port=443): Max retries exceeded with url: /n/b/raw/branch/a/b/c.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "高天流云",
@@ -467,7 +427,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 42
+    "stability": 28
   },
   {
     "name": "佰欣园线路",
@@ -477,27 +437,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 85
-  },
-  {
-    "name": "zzz1线路",
-    "url": "https://agit.ai/mmmgit/tvbox/raw/branch/main/zzz1.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 0,
-    "grade": "HTTPSConnectionPool(host='agit.ai', port=443): Max retries exceeded with url: /mmmgit/tvbox/raw/branch/main/zzz1.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "stability": 85
-  },
-  {
-    "name": "胖鸭线路",
-    "url": "https://agit.ai/cyl518/ylraw/branch/master/ml.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 0,
-    "grade": "HTTPSConnectionPool(host='agit.ai', port=443): Max retries exceeded with url: /cyl518/ylraw/branch/master/ml.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "甜蜜线路",
@@ -507,7 +447,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "元兴线路",
@@ -527,7 +467,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "夜猫子(有跑马灯)",
@@ -550,16 +490,6 @@
     "stability": 0
   },
   {
-    "name": "kvymin线路",
-    "url": "https://agit.ai/kvymin/TV/raw/branch/master/Box.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 0,
-    "grade": "HTTPSConnectionPool(host='agit.ai', port=443): Max retries exceeded with url: /kvymin/TV/raw/branch/master/Box.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "stability": 85
-  },
-  {
     "name": "荷城茶秀",
     "url": "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYichaHang/tvbox/main/ysj.json",
     "enable": true,
@@ -567,7 +497,7 @@
     "status": "unknown",
     "score": 0,
     "grade": "HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
-    "stability": 85
+    "stability": 71
   },
   {
     "name": "心魔在线",
@@ -647,7 +577,7 @@
     "status": "unknown",
     "score": 30,
     "grade": "FAIL",
-    "stability": 28
+    "stability": 14
   },
   {
     "name": "传说线路",
@@ -726,7 +656,7 @@
     "last_check": "",
     "status": "unknown",
     "score": 0,
-    "grade": "HTTPConnectionPool(host='box.ufuzi.com', port=80): Max retries exceeded with url: /tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/api.json (Caused by ConnectTimeoutError(<HTTPConnection(host='box.ufuzi.com', port=80) at 0x7bbcff8dc790>, 'Connection to box.ufuzi.com timed out. (connect timeout=8)'))",
+    "grade": "HTTPConnectionPool(host='box.ufuzi.com', port=80): Max retries exceeded with url: /tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/api.json (Caused by ConnectTimeoutError(<HTTPConnection(host='box.ufuzi.com', port=80) at 0x7fd2ca0236d0>, 'Connection to box.ufuzi.com timed out. (connect timeout=8)'))",
     "stability": 0
   },
   {
@@ -767,7 +697,7 @@
     "status": "unknown",
     "score": 20,
     "grade": "FAIL",
-    "stability": 42
+    "stability": 28
   },
   {
     "name": "肥猫线路.com",
@@ -776,8 +706,8 @@
     "last_check": "",
     "status": "unknown",
     "score": 0,
-    "grade": "HTTPSConnectionPool(host='ww38.xn--z7x900a.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww38.xn--z7x900a.com', port=443) at 0x7bbcff9bd490>, 'Connection to ww38.xn--z7x900a.com timed out. (connect timeout=8)'))",
-    "stability": 71
+    "grade": "HTTPSConnectionPool(host='ww38.xn--z7x900a.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww38.xn--z7x900a.com', port=443) at 0x7fd2ca165790>, 'Connection to ww38.xn--z7x900a.com timed out. (connect timeout=8)'))",
+    "stability": 57
   },
   {
     "name": "欧歌免费",
@@ -870,16 +800,6 @@
     "stability": 0
   },
   {
-    "name": "福利",
-    "url": "https://github.com/bizhangjie/CatVodSpider/blob/main/json/index18.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 30,
-    "grade": "FAIL",
-    "stability": 28
-  },
-  {
     "name": "南风接口",
     "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
     "enable": true,
@@ -897,6 +817,6 @@
     "status": "unknown",
     "score": 20,
     "grade": "FAIL",
-    "stability": 42
+    "stability": 28
   }
 ]
