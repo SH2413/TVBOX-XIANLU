@@ -150,16 +150,6 @@
     "stability": 100
   },
   {
-    "name": "zhangqun1818",
-    "url": "http://zhangqun1818.serv00.net/zq/api.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 50,
-    "grade": "C",
-    "stability": 100
-  },
-  {
     "name": "宝盒备用",
     "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
     "enable": true,
@@ -317,16 +307,6 @@
     "status": "unknown",
     "score": 80,
     "grade": "A",
-    "stability": 100
-  },
-  {
-    "name": "苍蓝",
-    "url": "https://13537.kstore.vip/tvbox/test.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 50,
-    "grade": "C",
     "stability": 100
   },
   {
@@ -567,16 +547,6 @@
     "status": "unknown",
     "score": 40,
     "grade": "C",
-    "stability": 42
-  },
-  {
-    "name": "饭太硬线路",
-    "url": "http://www.饭太硬.art/tv",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 14
+    "stability": 57
   }
 ]
