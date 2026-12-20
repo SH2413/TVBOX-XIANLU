@@ -180,6 +180,16 @@
     "stability": 100
   },
   {
+    "name": "王二小（网盘4K）",
+    "url": "http://tvbox.王二小放牛娃.top",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
+    "stability": 100
+  },
+  {
     "name": "盒子迷2026",
     "url": "https://盒子迷.top/禁止贩卖",
     "enable": true,
@@ -207,6 +217,16 @@
     "status": "unknown",
     "score": 50,
     "grade": "C",
+    "stability": 100
+  },
+  {
+    "name": "王二小备用",
+    "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
     "stability": 100
   },
   {
@@ -267,6 +287,16 @@
     "status": "unknown",
     "score": 50,
     "grade": "C",
+    "stability": 100
+  },
+  {
+    "name": "王二小接口",
+    "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
     "stability": 100
   },
   {
@@ -480,33 +510,13 @@
     "stability": 85
   },
   {
-    "name": "王二小（网盘4K）",
-    "url": "http://tvbox.王二小放牛娃.top",
+    "name": "zhangqun1818",
+    "url": "http://zhangqun1818.serv00.net/zq/api.json",
     "enable": true,
     "last_check": "",
     "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 85
-  },
-  {
-    "name": "王二小备用",
-    "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 85
-  },
-  {
-    "name": "王二小接口",
-    "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
+    "score": 50,
+    "grade": "C",
     "stability": 85
   },
   {
@@ -517,6 +527,16 @@
     "status": "unknown",
     "score": 60,
     "grade": "B",
+    "stability": 85
+  },
+  {
+    "name": "苍蓝",
+    "url": "https://13537.kstore.vip/tvbox/test.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 50,
+    "grade": "C",
     "stability": 85
   },
   {
@@ -548,5 +568,25 @@
     "score": 40,
     "grade": "C",
     "stability": 57
+  },
+  {
+    "name": "福利",
+    "url": "https://github.com/bizhangjie/CatVodSpider/blob/main/json/index18.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 28
+  },
+  {
+    "name": "饭太硬线路",
+    "url": "http://www.饭太硬.art/tv",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
+    "stability": 14
   }
 ]
