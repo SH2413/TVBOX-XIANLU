@@ -100,6 +100,46 @@
     "stability": 100
   },
   {
+    "name": "x分享者线路",
+    "url": "https://agit.ai/66666/mao/raw/branch/master/00/000.m3u8",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 100
+  },
+  {
+    "name": "agit/abc线路",
+    "url": "https://agit.ai/n/b/raw/branch/a/b/c.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 100
+  },
+  {
+    "name": "zzz1线路",
+    "url": "https://agit.ai/mmmgit/tvbox/raw/branch/main/zzz1.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 100
+  },
+  {
+    "name": "胖鸭线路",
+    "url": "https://agit.ai/cyl518/ylraw/branch/master/ml.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 100
+  },
+  {
     "name": "小马线路",
     "url": "https://szyyds.cn/tv/x.json",
     "enable": true,
@@ -107,6 +147,16 @@
     "status": "unknown",
     "score": 60,
     "grade": "B",
+    "stability": 100
+  },
+  {
+    "name": "kvymin线路",
+    "url": "https://agit.ai/kvymin/TV/raw/branch/master/Box.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
     "stability": 100
   },
   {
@@ -470,66 +520,6 @@
     "stability": 100
   },
   {
-    "name": "x分享者线路",
-    "url": "https://agit.ai/66666/mao/raw/branch/master/00/000.m3u8",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 85
-  },
-  {
-    "name": "agit/abc线路",
-    "url": "https://agit.ai/n/b/raw/branch/a/b/c.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 85
-  },
-  {
-    "name": "zzz1线路",
-    "url": "https://agit.ai/mmmgit/tvbox/raw/branch/main/zzz1.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 85
-  },
-  {
-    "name": "胖鸭线路",
-    "url": "https://agit.ai/cyl518/ylraw/branch/master/ml.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 85
-  },
-  {
-    "name": "kvymin线路",
-    "url": "https://agit.ai/kvymin/TV/raw/branch/master/Box.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 40,
-    "grade": "C",
-    "stability": 85
-  },
-  {
-    "name": "zhangqun1818",
-    "url": "http://zhangqun1818.serv00.net/zq/api.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 50,
-    "grade": "C",
-    "stability": 85
-  },
-  {
     "name": "苍蓝",
     "url": "https://13537.kstore.vip/tvbox/test.json",
     "enable": true,
@@ -540,16 +530,6 @@
     "stability": 85
   },
   {
-    "name": "荷城茶秀",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYichaHang/tvbox/main/ysj.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
-    "stability": 71
-  },
-  {
     "name": "南风线路",
     "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/Xc.json",
     "enable": true,
@@ -558,6 +538,16 @@
     "score": 40,
     "grade": "C",
     "stability": 57
+  },
+  {
+    "name": "福利",
+    "url": "https://github.com/bizhangjie/CatVodSpider/blob/main/json/index18.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 40,
+    "grade": "C",
+    "stability": 42
   },
   {
     "name": "饭太硬线路",
