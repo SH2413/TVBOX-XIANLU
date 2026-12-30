@@ -190,6 +190,16 @@
     "stability": 100
   },
   {
+    "name": "zhangqun1818",
+    "url": "http://zhangqun1818.serv00.net/zq/api.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 50,
+    "grade": "C",
+    "stability": 100
+  },
+  {
     "name": "宝盒备用",
     "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
     "enable": true,
@@ -500,16 +510,6 @@
     "stability": 100
   },
   {
-    "name": "zhangqun1818",
-    "url": "http://zhangqun1818.serv00.net/zq/api.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 50,
-    "grade": "C",
-    "stability": 85
-  },
-  {
     "name": "宝盒接口",
     "url": "http://宝盒接口.top",
     "enable": true,
@@ -530,6 +530,16 @@
     "stability": 71
   },
   {
+    "name": "荷城茶秀",
+    "url": "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYichaHang/tvbox/main/ysj.json",
+    "enable": true,
+    "last_check": "",
+    "status": "unknown",
+    "score": 60,
+    "grade": "B",
+    "stability": 71
+  },
+  {
     "name": "盒子迷2026",
     "url": "https://盒子迷.top/禁止贩卖",
     "enable": true,
@@ -547,16 +557,6 @@
     "status": "unknown",
     "score": 40,
     "grade": "C",
-    "stability": 57
-  },
-  {
-    "name": "荷城茶秀",
-    "url": "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYichaHang/tvbox/main/ysj.json",
-    "enable": true,
-    "last_check": "",
-    "status": "unknown",
-    "score": 60,
-    "grade": "B",
     "stability": 57
   },
   {
